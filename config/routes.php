@@ -14,7 +14,7 @@ return function (RouteBuilder $routes): void {
 
     $routes->setRouteClass(DashedRoute::class);
 
-    // Public Pages
+   
     $routes->scope('/', function (RouteBuilder $builder): void {
 
         $builder->connect('/', [
@@ -47,7 +47,7 @@ return function (RouteBuilder $routes): void {
         $builder->fallbacks();
     });
 
-    // Admin Pages
+ 
     $routes->prefix('Admin', function (RouteBuilder $builder): void {
 
         $builder->connect('/', [

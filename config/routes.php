@@ -1,4 +1,3 @@
-
 <?php
 
 /**
@@ -42,7 +41,6 @@ return function (RouteBuilder $routes): void {
             'action' => 'index',
         ]);
 
-        $builder->connect('/pages/*', 'Pages::display');
 
         $builder->fallbacks();
     });
